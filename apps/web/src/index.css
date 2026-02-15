@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LCARS - Star Trek Interface Style */
+:root {
+  --lcars-orange: #FF9900;
+  --lcars-gold: #FFCC00;
+  --lcars-pink: #CC6699;
+  --lcars-purple: #9999CC;
+  --lcars-blue: #6699CC;
+  --lcars-tan: #FFCC99;
+  --lcars-red: #CC3333;
+  --lcars-bg: #000000;
+  --lcars-bg-panel: #1a1a2e;
+  --lcars-text: #FFFFFF;
+  --lcars-text-dim: #999999;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Arial', 'Helvetica', sans-serif;
+  background: #000000;
+  color: #FFFFFF;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a14;
+  border-left: 2px solid #FF9900;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF9900;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFCC00;
+}
+
+/* Selection */
+::selection {
+  background: #FF9900;
+  color: #000;
+}
+
+/* Button base */
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Input */
+input, textarea {
+  font-family: inherit;
+  background: rgba(0, 0, 0, 0.5);
+  border: 2px solid #FF9900;
+  border-radius: 12px;
+  color: #FFFFFF;
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  text-transform: none;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #FFCC00;
+  box-shadow: 0 0 10px rgba(255, 153, 0, 0.3);
+}
